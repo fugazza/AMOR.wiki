@@ -12,7 +12,7 @@ On this wiki you will find description of the philosophy and structure of AMOR, 
 
 # Modules
 ## OpenTherm messaging modules
-* [OpenthermAdapter](modules/OpenthermAdapter)
+* [OpenthermAdapter](OpenthermAdapter)
 * MonitorOTchannel
 * LoopbackOTchannel
 ## Regulator modules
