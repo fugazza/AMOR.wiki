@@ -8,11 +8,11 @@ On this wiki you will find description of the philosophy and structure of AMOR, 
 
 # AMOR
 * About AMOR
-* Config.h - file with configuration options
+* [Config.h](Config.h) - file with configuration options
 
 # Modules
 ## OpenTherm messaging modules
-* OpenthermAdapter
+* [OpenthermAdapter](modules/OpenthermAdapter)
 * MonitorOTchannel
 * LoopbackOTchannel
 ## Regulator modules
